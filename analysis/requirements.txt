@@ -1,0 +1,27 @@
+# 供应链网络分析所需Python包
+# Required Python packages for supply chain network analysis
+
+# 核心网络分析库
+networkx>=3.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 数据可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# 图形导出格式支持
+lxml>=4.9.0
+
+# 可选：高级网络可视化（需要单独安装）
+# python-igraph>=0.10.0
+# graph-tool  # 注意：需要特殊安装方式
+
+# 可选：Jupyter支持
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0
+
+# 如果需要使用原有的数据预处理脚本
+# pycountry>=22.3.5
+# google-cloud-bigquery>=3.0.0
